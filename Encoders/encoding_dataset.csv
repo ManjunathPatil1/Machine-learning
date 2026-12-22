@@ -1,0 +1,201 @@
+property_type,neighborhood,condition,city,floor_area_sqft,bedrooms,property_age_years,sale_price
+House,Oakwood,Excellent,Springfield,2963,5,51,747019.91
+Townhouse,Cedar Park,Excellent,Fairview,2762,3,14,704744.41
+Condo,Hillcrest,Good,Madison,2263,5,17,592144.27
+Condo,West End,Fair,Georgetown,3181,4,19,710492.5
+Condo,Hillcrest,Poor,Madison,1059,4,10,319861.06
+Townhouse,Oakwood,Fair,Georgetown,3278,5,9,747995.95
+House,Maple Grove,Fair,Madison,3080,3,20,675530.57
+Townhouse,Cedar Park,Good,Springfield,2110,4,52,520939.83
+House,Oakwood,Fair,Fairview,2753,2,0,635747.72
+House,Maple Grove,Good,Georgetown,2156,5,16,557626.96
+Condo,Oakwood,Good,Springfield,1452,4,3,420636.06
+Townhouse,West End,Good,Georgetown,2939,4,33,662725.41
+Townhouse,Maple Grove,Fair,Madison,1388,3,15,420291.22
+Townhouse,Hillcrest,Excellent,Fairview,1580,5,47,491984.27
+Townhouse,West End,Good,Georgetown,2154,1,35,485448.91
+Townhouse,Oakwood,Good,Georgetown,3044,1,47,649595.75
+Condo,Riverside,Fair,Springfield,1774,3,38,427004.25
+House,Riverside,Fair,Springfield,2083,4,26,525481.72
+Townhouse,Hillcrest,Excellent,Madison,816,5,51,311331.46
+Condo,Cedar Park,Good,Georgetown,1024,3,28,312098.96
+Condo,Downtown,Good,Springfield,856,4,56,281758.03
+Condo,Hillcrest,Good,Madison,901,3,59,255073.69
+House,West End,Good,Springfield,3131,5,35,732304.44
+Townhouse,Downtown,Excellent,Madison,3057,4,40,752085.29
+Townhouse,West End,Fair,Madison,3001,3,15,618945.85
+Condo,Oakwood,Excellent,Springfield,855,5,48,308246.31
+Condo,Maple Grove,Poor,Madison,917,1,40,240974.03
+Townhouse,Lakeside,Good,Georgetown,1485,5,54,466884.47
+Condo,Lakeside,Good,Georgetown,2282,1,16,583876.74
+Condo,Downtown,Fair,Springfield,1635,2,47,396778.26
+Condo,Hillcrest,Fair,Springfield,2065,5,28,499599.09
+House,Maple Grove,Good,Springfield,1184,4,11,379546.02
+House,Riverside,Excellent,Fairview,2746,5,10,732172.1
+Condo,Maple Grove,Good,Springfield,1578,4,33,434925.6
+Townhouse,Hillcrest,Excellent,Georgetown,886,4,19,388126.62
+House,West End,Excellent,Georgetown,2779,2,6,695819.59
+Townhouse,West End,Good,Georgetown,3227,1,25,684715.43
+Townhouse,Hillcrest,Excellent,Springfield,741,1,39,257395.88
+House,Oakwood,Poor,Springfield,1922,2,19,441477.87
+Condo,West End,Fair,Georgetown,3016,1,57,587924.62
+House,Downtown,Excellent,Fairview,2677,3,46,667418.34
+Townhouse,Lakeside,Excellent,Madison,3098,4,30,759082.12
+Townhouse,Riverside,Fair,Georgetown,1862,5,56,466817.7
+Condo,West End,Good,Springfield,1742,3,25,421980.85
+House,West End,Good,Springfield,2685,5,8,653538.68
+Townhouse,Riverside,Excellent,Springfield,1130,5,2,434829.06
+Condo,Maple Grove,Good,Springfield,1370,5,56,373160.15
+Townhouse,Hillcrest,Good,Springfield,2382,3,57,565342.09
+Townhouse,Maple Grove,Good,Georgetown,2571,2,44,589644.08
+Townhouse,Riverside,Good,Madison,1035,5,6,360111.42
+Townhouse,Downtown,Good,Georgetown,2123,2,17,538215.18
+House,Hillcrest,Excellent,Georgetown,1721,3,2,557735.54
+Condo,Downtown,Good,Georgetown,2104,1,3,509778.41
+Condo,Oakwood,Fair,Springfield,3383,4,14,692006.91
+Condo,West End,Fair,Fairview,914,4,34,224683.1
+House,Downtown,Good,Georgetown,3487,1,3,807542.2
+Condo,West End,Excellent,Springfield,1958,2,59,453958.35
+House,Riverside,Fair,Springfield,2861,3,27,654327.78
+Townhouse,Downtown,Poor,Madison,1888,3,15,498623.8
+Townhouse,Lakeside,Good,Georgetown,1570,5,30,429143.31
+Townhouse,Maple Grove,Fair,Georgetown,2857,2,47,615878.68
+Townhouse,Downtown,Excellent,Georgetown,2625,5,18,729528.76
+Condo,Oakwood,Good,Springfield,1103,3,2,325184.38
+Townhouse,Cedar Park,Fair,Georgetown,2675,5,3,638203.87
+Condo,Cedar Park,Excellent,Georgetown,2808,2,51,613482.16
+House,Lakeside,Fair,Madison,1785,1,6,465013.08
+Townhouse,Hillcrest,Fair,Georgetown,3291,1,38,685654.76
+Condo,Oakwood,Fair,Georgetown,2494,2,23,570769.71
+House,Lakeside,Fair,Fairview,1634,5,46,504467.73
+Condo,Lakeside,Poor,Springfield,730,1,3,243981.22
+Townhouse,Oakwood,Poor,Fairview,2589,2,53,562421.2
+House,Riverside,Fair,Springfield,1285,1,41,337111.53
+Condo,Downtown,Poor,Springfield,2818,5,26,678913.82
+House,Cedar Park,Good,Springfield,2170,4,12,570934.03
+Townhouse,Hillcrest,Good,Madison,2006,4,58,506501.16
+Condo,Hillcrest,Good,Madison,1158,4,18,382549.49
+House,Hillcrest,Good,Madison,2692,4,29,730037.07
+House,Maple Grove,Good,Madison,1164,4,23,403845.71
+Condo,Riverside,Excellent,Madison,1869,1,13,477574.71
+Townhouse,Riverside,Excellent,Madison,3041,5,24,772159.96
+Townhouse,Oakwood,Poor,Springfield,3277,4,9,704523.35
+Condo,Hillcrest,Fair,Georgetown,3469,4,0,772625.0
+House,West End,Fair,Fairview,3382,2,17,740632.03
+Townhouse,Hillcrest,Fair,Springfield,2256,5,6,583301.71
+Condo,Hillcrest,Good,Georgetown,1261,2,24,369951.52
+Townhouse,Cedar Park,Good,Madison,3049,1,51,647199.7
+House,Downtown,Poor,Springfield,2944,5,9,713551.66
+House,Lakeside,Good,Springfield,3472,2,0,837459.32
+Townhouse,Lakeside,Good,Springfield,2522,1,6,588820.66
+Townhouse,Hillcrest,Fair,Fairview,1096,4,30,353611.45
+Condo,Maple Grove,Excellent,Springfield,2108,2,16,519399.61
+Townhouse,Oakwood,Poor,Madison,1955,5,29,438954.02
+Townhouse,Cedar Park,Excellent,Madison,3060,3,1,741731.78
+Condo,Oakwood,Poor,Georgetown,1799,1,19,390399.62
+Townhouse,Lakeside,Excellent,Madison,1620,5,24,508129.88
+House,Lakeside,Excellent,Madison,924,3,25,401440.64
+House,Maple Grove,Excellent,Madison,3039,2,33,689476.5
+Townhouse,Hillcrest,Excellent,Springfield,2814,4,46,676981.13
+Condo,Oakwood,Excellent,Springfield,815,3,28,285802.52
+House,Riverside,Good,Madison,1914,1,50,465588.25
+Townhouse,Oakwood,Excellent,Springfield,2043,4,31,545417.29
+House,Maple Grove,Fair,Springfield,2014,3,15,489862.14
+Townhouse,Riverside,Good,Springfield,3273,4,13,781925.65
+House,Cedar Park,Good,Georgetown,1121,5,19,390940.05
+Townhouse,Lakeside,Excellent,Fairview,1557,4,35,450921.07
+Townhouse,Downtown,Good,Madison,1206,4,14,370308.17
+Townhouse,Oakwood,Good,Fairview,1383,2,54,351093.61
+Condo,Lakeside,Good,Springfield,3239,2,28,732400.65
+Condo,Oakwood,Fair,Fairview,3334,3,51,678151.6
+Townhouse,Riverside,Fair,Springfield,825,5,40,288940.35
+House,West End,Good,Georgetown,2469,3,20,596931.2
+Townhouse,West End,Good,Springfield,1351,2,13,391432.99
+Condo,Riverside,Fair,Fairview,1239,4,44,314197.9
+Condo,Oakwood,Good,Georgetown,1517,5,19,407520.57
+Condo,Downtown,Good,Madison,1244,5,14,394453.52
+Condo,West End,Good,Fairview,2072,2,55,458238.33
+House,West End,Good,Madison,3487,4,28,805358.95
+House,West End,Good,Georgetown,2342,3,2,577133.21
+House,Cedar Park,Fair,Fairview,2725,3,29,570366.0
+House,Maple Grove,Excellent,Madison,2081,2,27,515200.14
+Condo,Oakwood,Excellent,Georgetown,738,1,51,222279.27
+Townhouse,Riverside,Good,Madison,935,2,42,285345.42
+Condo,Lakeside,Good,Fairview,1452,3,11,434292.23
+Condo,Cedar Park,Good,Springfield,1382,5,9,421431.62
+Townhouse,Cedar Park,Excellent,Springfield,3053,5,36,727905.07
+Condo,Downtown,Good,Georgetown,3062,1,2,727346.79
+House,Downtown,Excellent,Madison,3091,4,19,768759.65
+Townhouse,Riverside,Good,Fairview,2485,1,8,576853.64
+Condo,Downtown,Good,Fairview,2257,4,1,607937.51
+Condo,Lakeside,Fair,Madison,2517,2,55,526847.16
+Condo,Lakeside,Good,Madison,1839,3,5,525313.83
+Condo,Oakwood,Fair,Madison,2576,4,0,603731.06
+House,Oakwood,Good,Fairview,2924,3,55,649871.15
+Condo,Maple Grove,Excellent,Madison,2836,5,11,742345.52
+Townhouse,Hillcrest,Fair,Fairview,2418,3,48,537595.85
+House,Maple Grove,Good,Georgetown,862,5,1,405465.96
+Condo,Cedar Park,Poor,Springfield,2729,4,9,601611.37
+House,Oakwood,Good,Springfield,1726,2,6,443739.67
+Condo,Downtown,Poor,Fairview,2782,4,42,612358.39
+Condo,Cedar Park,Excellent,Madison,2210,3,37,523975.1
+Townhouse,West End,Fair,Madison,3167,3,28,657824.88
+House,Oakwood,Excellent,Fairview,1647,1,14,468800.67
+House,Lakeside,Excellent,Georgetown,3307,1,5,818871.64
+Condo,Lakeside,Good,Fairview,3064,3,34,699476.65
+Townhouse,Cedar Park,Excellent,Springfield,1627,1,13,469908.1
+Townhouse,Oakwood,Excellent,Springfield,2051,5,35,572830.16
+House,Cedar Park,Excellent,Georgetown,2187,5,41,615486.04
+House,Cedar Park,Fair,Springfield,2852,4,50,646948.27
+Townhouse,Downtown,Good,Georgetown,2629,4,29,679388.57
+House,Downtown,Poor,Fairview,3085,3,0,678684.03
+Townhouse,Lakeside,Good,Springfield,1735,1,16,470541.87
+House,Riverside,Fair,Fairview,2113,2,51,471099.89
+Townhouse,Oakwood,Good,Madison,1906,3,31,480564.52
+House,Hillcrest,Good,Fairview,3246,5,37,759551.02
+Condo,Cedar Park,Good,Georgetown,1553,2,27,395916.84
+Condo,Cedar Park,Good,Madison,2343,3,9,607283.5
+House,Downtown,Excellent,Fairview,1036,2,53,354385.6
+Condo,Cedar Park,Excellent,Madison,3080,1,46,678275.85
+Condo,Riverside,Good,Georgetown,1775,1,59,403754.61
+Townhouse,West End,Good,Fairview,1653,2,51,394154.27
+Townhouse,Maple Grove,Excellent,Springfield,2332,1,17,578580.33
+Condo,Cedar Park,Fair,Fairview,2096,1,15,479746.48
+Condo,Downtown,Fair,Georgetown,3074,2,14,708026.15
+Condo,Cedar Park,Poor,Springfield,2187,2,55,476107.88
+Condo,Riverside,Good,Georgetown,2147,3,33,528952.4
+Townhouse,Lakeside,Good,Madison,993,1,27,345230.94
+House,Hillcrest,Excellent,Madison,761,2,58,270762.71
+House,Oakwood,Good,Fairview,1815,3,36,468542.47
+Condo,Riverside,Good,Georgetown,3494,5,54,789125.79
+House,Maple Grove,Excellent,Springfield,3268,4,59,775459.37
+House,Oakwood,Excellent,Fairview,2461,5,4,668612.19
+House,West End,Fair,Fairview,2466,2,21,571707.88
+Townhouse,Hillcrest,Good,Fairview,1796,3,44,476495.33
+Townhouse,Oakwood,Good,Fairview,1197,3,48,359266.13
+Townhouse,Cedar Park,Fair,Springfield,723,5,8,295727.18
+Condo,Riverside,Fair,Springfield,1648,5,19,437426.03
+Townhouse,West End,Excellent,Springfield,1586,5,32,465396.83
+House,West End,Good,Madison,1236,4,47,299568.11
+Townhouse,Hillcrest,Good,Fairview,1425,3,6,441757.71
+Condo,Oakwood,Good,Madison,769,3,36,184051.74
+Townhouse,Riverside,Good,Madison,2402,5,17,584590.73
+House,Cedar Park,Excellent,Madison,3296,2,12,785515.37
+Condo,Cedar Park,Excellent,Madison,2634,2,30,625670.59
+Townhouse,Downtown,Good,Madison,1954,5,24,523871.42
+Condo,Riverside,Good,Madison,1876,2,38,443237.96
+Condo,Riverside,Excellent,Madison,1561,2,19,470290.82
+House,Riverside,Good,Madison,1098,3,49,334859.4
+Condo,Maple Grove,Excellent,Fairview,2375,2,4,642758.41
+House,Cedar Park,Fair,Springfield,2286,5,51,545541.6
+House,Downtown,Excellent,Georgetown,720,5,1,391860.72
+Townhouse,West End,Good,Fairview,1863,2,44,469077.49
+Condo,Downtown,Fair,Madison,1478,3,20,406660.54
+Condo,Oakwood,Good,Springfield,1176,5,23,345933.12
+Condo,Lakeside,Good,Fairview,2668,4,1,680145.45
+Townhouse,West End,Poor,Madison,2172,2,42,448447.79
+House,Maple Grove,Good,Madison,2474,3,9,595925.17
+Condo,Riverside,Excellent,Madison,2697,4,39,648243.36
+House,Downtown,Fair,Fairview,3449,4,43,760276.16
+Condo,Oakwood,Good,Georgetown,2947,1,50,630947.16
+Townhouse,Oakwood,Good,Madison,2437,2,42,552552.24
